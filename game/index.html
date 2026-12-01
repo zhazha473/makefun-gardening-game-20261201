@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terrace of Four Seasons — a gardening game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e2418;
+    height: 100%;
+  }
+  body {
+    display: block;
+    overflow: hidden;
+    min-height: 0;
+    font-family: sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    margin: 0 auto;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: auto;
+    cursor: pointer;
+    background: #efe6c8;
+  }
+  #selftest {
+    display: none;
+    white-space: pre;
+    color: #f2e8c8;
+    font: 13px monospace;
+    padding: 8px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="selftest"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
